@@ -1,0 +1,12 @@
+:: StoryScript [script]
+// Where the magic happens.
+
+/*
+    GLOBAL VARIABLES
+*/
+window.player = {};
+window.worldState = {};
+
+/*
+    FUNCTIONS/METHODS
+*/

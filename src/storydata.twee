@@ -1,0 +1,10 @@
+:: StoryTitle
+Future Noir
+
+:: StoryData
+{
+    "ifid": "75E57C73-A998-4A5D-AAEA-C264FE3911B5",
+    "format": "Snowman",
+    "format-version": "2.0.2",
+    "start": "Title"
+}
